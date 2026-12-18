@@ -1,0 +1,9 @@
+# Build output folder (IntelliJ puts compiled code here)
+out/
+
+# IntelliJ IDEA settings (personal to your computer)
+.idea/
+*.iml
+
+# Compiled Java files (rebuilt from .java source anyway)
+*.class
