@@ -37,6 +37,17 @@ In IntelliJ IDEA you can also open `Main.java` or `LabTests.java` and press the 
 
  #### Why is the link between Playlist and Song an aggregation?
 
+Cause Song and Playlists are separate classes and Playlist has Song's objects but not own them. Even if the Playlist is deleted the Song's objects still exist and are not affected.
+
+####One bug you met and how you fixed it.
+
+for(int i=0; i<count - 1; i++){  
+remove() deleted song cause i was equal to 0. Changing 0 to index fixed that bug and make the removing song appropriate.
+
+
+## AI USE
+
+I used Claude to assist me. Claude explained terminology such as 'ggregation'. It aslo explained assignment rules and helped to fix my bugs. One of the is related with song remove() methode where i wrote 0 instead of index.
  
 
 
