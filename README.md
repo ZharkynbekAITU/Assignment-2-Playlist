@@ -39,7 +39,7 @@ In IntelliJ IDEA you can also open `Main.java` or `LabTests.java` and press the 
 
 Cause Song and Playlists are separate classes and Playlist has Song's objects but not own them. Even if the Playlist is deleted the Song's objects still exist and are not affected.
 
-####One bug you met and how you fixed it.
+#### One bug you met and how you fixed it.
 
 for(int i=0; i<count - 1; i++){  
 remove() deleted song cause i was equal to 0. Changing 0 to index fixed that bug and make the removing song appropriate.
