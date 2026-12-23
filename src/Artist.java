@@ -33,6 +33,6 @@ public Artist(String name, String genre, int debutYear){
         if(debutYear==0){
             return name + " (" + genre + ")";
         }
-        return name + " (" + genre + ", since" + debutYear + ")" ;
+        return name + " (" + genre + ", since " + debutYear + ")" ;
     }
 }
