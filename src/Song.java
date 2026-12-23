@@ -59,6 +59,6 @@ public class Song {
         return String.format("%d:%02d", m, s);
     }
     @Override public String toString(){
-       return title + " by " + getArtist() + "[" + duration() + "]" +"plays: " + plays + "likes: " + likes;
+       return title + " by " + getArtist() + " [ " + duration() + "] plays: " + plays + ", likes: " + likes;
     }
 }
