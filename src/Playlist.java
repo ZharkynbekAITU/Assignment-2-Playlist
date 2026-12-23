@@ -122,7 +122,7 @@ public class Playlist {
     public void printReport(){
         System.out.println(toString());
         for(int i=0; i<count; i++){
-            System.out.println((i+1) + "." + songs[i]);
+            System.out.println((i+1) + ". " + songs[i]);
         }
     }
 
